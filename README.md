@@ -1,116 +1,217 @@
-\# Netflix Content Distribution Analysis
+# 🎬 Netflix Content Distribution Analysis
 
+<p align="center">
+  <b>End-to-End Data Science & Machine Learning Project</b>
+</p>
 
+<p align="center">
+  <a href="https://netflix-content-distribution-analysis-jvmpukubdmehspuxqie6tb.streamlit.app/">🚀 Live Dashboard</a> |
+  <a href="https://github.com/Dhana-web-coder/netflix-content-distribution-analysis">💻 GitHub Repository</a>
+</p>
 
-\## Project Overview
+---
 
-An end-to-end Data Science project that analyzes Netflix Movies and TV Shows to discover content distribution patterns, trends, and business insights.
+## 📌 Project Overview
 
+Netflix Content Distribution Analysis is an end-to-end Data Science project developed using Python, Machine Learning, and Streamlit.
 
+The main objective of this project is to analyze Netflix Movies and TV Shows, understand content distribution patterns, identify popular genres, explore release trends, and generate meaningful business insights.
 
-\## Dataset
+An interactive Streamlit dashboard is developed to visualize the analysis and provide Machine Learning-based content type predictions.
 
-\- Total Records: 8,790
+## 🔗 Project Links
 
-\- Movies: 6,126
+Explore the Netflix Content Distribution Analysis project through the links below:
 
-\- TV Shows: 2,664
+### 💻 GitHub Repository
+Access the complete source code, project files, dataset, and machine learning implementation.
 
-\- Source file: `data/netflix\_cleaned\_final.csv`
+👉 [**View GitHub Repository**](https://github.com/Dhana-web-coder/netflix-content-distribution-analysis)
 
+### 🚀 Live Dashboard
+Explore the interactive Netflix Content Distribution Analysis dashboard, featuring content analytics, trend analysis, business insights, and machine learning predictions.
 
+👉 [**Launch Live Dashboard**](https://netflix-content-distribution-analysis-jvmpukubdmehspuxqie6tb.streamlit.app/)
 
-\## Technologies Used
+---
 
-\- Python
+<p align="center">
+  <b>Explore the Code | Analyze the Data | Discover Insights</b>
+</p>
+## 🎯 Project Objectives
 
-\- Pandas
+- Analyze Netflix Movies and TV Shows.
+- Understand content distribution patterns.
+- Identify popular genres and countries.
+- Analyze year-wise content release trends.
+- Explore business insights from Netflix data.
+- Build Machine Learning classification models.
+- Develop an interactive analytics dashboard.
 
-\- NumPy
+## 🛠️ Technologies Used
 
-\- Scikit-learn
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Pandas | Data Cleaning and Manipulation |
+| NumPy | Numerical Operations |
+| Matplotlib | Data Visualization |
+| Plotly | Interactive Visualizations |
+| Scikit-learn | Machine Learning |
+| TF-IDF | Text Feature Extraction |
+| Cosine Similarity | Content Recommendation |
+| Streamlit | Interactive Dashboard |
+| Joblib | Model Saving and Loading |
 
-\- Streamlit
+## 📊 Dashboard Features
 
-\- Matplotlib
+### 1. Overview
+- Total Netflix content analysis
+- Movies and TV Shows distribution
+- Key performance indicators
+- Content summary
 
+### 2. Content Analytics
+- Genre distribution
+- Country-wise content analysis
+- Movies vs TV Shows comparison
+- Content category insights
 
+### 3. Trend Analysis
+- Year-wise content trends
+- Release year analysis
+- Content growth patterns
+- Future trend forecasting
 
-\## Project Modules
+### 4. Business Insights
+- Popular content categories
+- Genre-based insights
+- Country-wise distribution
+- Business recommendations
 
-1\. Data Cleaning and Preprocessing
+### 5. Machine Learning Prediction
+- Random Forest classification
+- Logistic Regression classification
+- Movie vs TV Show prediction
+- Prediction confidence display
+- Downloadable prediction report
 
-2\. Exploratory Data Analysis (EDA)
+## 🤖 Machine Learning Models
 
-3\. Content Distribution Analysis
+This project implements two classification algorithms:
 
-4\. Trend Analysis and Prediction
+**1. Logistic Regression**
+- Supervised Machine Learning algorithm
+- Used for content type classification
 
-5\. Machine Learning Classification
+**2. Random Forest Classifier**
+- Ensemble Machine Learning algorithm
+- Used for content type prediction
 
-6\. Recommendation System
+**Model Performance (Initial Results)**
 
-7\. Interactive Streamlit Dashboard
+| Model | Reported Accuracy |
+|---|---:|
+| Logistic Regression | 99.72% |
+| Random Forest | 99.89% |
 
-8\. Business Insights
+**Note:** These are initial reported accuracy results. Further validation is required because duration-related features may reveal the target class (Movie or TV Show). Independent test evaluation and data leakage checks are necessary before treating these scores as reliable model performance.
 
+## 📈 Dataset Information
 
+The cleaned Netflix dataset contains:
 
-\## Dashboard Pages
+| Metric | Value |
+|---|---:|
+| Total Records | 8,790 |
+| Movies | 6,126 |
+| TV Shows | 2,664 |
+| Average Movie Duration | 99.58 minutes |
+| Average TV Show Seasons | 1.75 |
 
-\- Overview
+## 📁 Project Structure
 
-\- Content Analytics
+```text
+netflix-content-distribution-analysis/
+│
+├── app.py
+├── README.md
+├── requirements.txt
+│
+├── data/
+│   └── netflix_cleaned.csv
+│
+└── models/
+    ├── README.md
+    ├── logistic_regression_model.pkl
+    └── random_forest_model.pkl
+```
 
-\- Trend Analysis
+## ⚙️ Installation and Setup
 
-\- Business Insights
+Follow these steps to run the project locally.
 
-
-
-\## Run the Project
-
-
-
-Install dependencies:
-
-
+### Step 1: Clone the Repository
 
 ```bash
+git clone https://github.com/Dhana-web-coder/netflix-content-distribution-analysis.git
+```
 
+### Step 2: Navigate to Project Folder
+
+```bash
+cd netflix-content-distribution-analysis
+```
+
+### Step 3: Create Virtual Environment
+
+```bash
+python -m venv env
+```
+
+### Step 4: Activate Virtual Environment
+
+For Windows:
+
+```bash
+env\Scripts\activate
+```
+
+### Step 5: Install Dependencies
+
+```bash
 pip install -r requirements.txt
-
 ```
 
-
-
-Start dashboard:
-
-
+### Step 6: Run Streamlit Dashboard
 
 ```bash
-
 streamlit run app.py
-
 ```
 
+The dashboard will open in your web browser.
+
+## 📦 Requirements
+
+The project uses the following Python libraries:
+
+- streamlit
+- pandas
+- numpy
+- scikit-learn
+- joblib
+- plotly
+- matplotlib
+
+## 🔮 Future Improvements
+
+- Improve Machine Learning model validation.
+- Add more advanced recommendation techniques.
+- Enhance prediction accuracy using leakage-free features.
+- Add more interactive visualizations.
+- Integrate regularly updated content datasets.
+- Improve dashboard performance and user experience.
 
 
-\## Key Findings
 
-\- Total Netflix titles analyzed: 8,790
-
-\- Movies account for approximately 69.69% of the dataset.
-
-\- TV Shows account for approximately 30.31%.
-
-\- Average movie duration: 99.58 minutes.
-
-\- Peak content release year: 2018.
-
-
-
-\## Project Goal
-
-To understand Netflix content distribution and provide data-driven business insights through data analysis, machine learning, and interactive visualization.
-
+Data Science | Python | Machine Learning | Data Analytics
