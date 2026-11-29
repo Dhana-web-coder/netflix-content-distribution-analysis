@@ -146,6 +146,11 @@ netflix-content-distribution-analysis/
     ├── logistic_regression_model.pkl
     └── random_forest_model.pkl
 ```
+## 👩‍💻 GitHub Portfolio
+
+Explore all my Data Analytics, Python, SQL, and Machine Learning projects.
+
+[🚀 Explore My GitHub Portfolio](https://github.com/Dhana-web-coder)
 
 ## ⚙️ Installation and Setup
 
