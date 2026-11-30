@@ -731,10 +731,10 @@ elif page == "Trend Analysis":
 
         if not type_year.empty:
 
-            st.line_chart(
-                type_year,
-                color=["#E50914", "#FFFFFF"]
-            )
+    st.line_chart(type_year)
+
+else:
+    st.info("Movie and TV Show trend data unavailable.")
 
     st.divider()
 
