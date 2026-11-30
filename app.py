@@ -712,7 +712,7 @@ elif page == "Trend Analysis":
             )
 
     st.divider()
-
+    
     st.subheader("🎬 Movie vs TV Show Trend")
 
     if (
@@ -730,11 +730,16 @@ elif page == "Trend Analysis":
         )
 
         if not type_year.empty:
+            st.line_chart(type_year)
 
-    st.line_chart(type_year)
+        else:
+            st.info("Movie and TV Show trend data unavailable.")
 
-else:
-    st.info("Movie and TV Show trend data unavailable.")
+    else:
+        st.info("Required columns are unavailable.")
+
+
+    
 
     st.divider()
 
